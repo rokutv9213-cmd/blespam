@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">blespam</string>
+    <string name="header">ble//spam</string>
+    <string name="subtitle">advertiser flood · continuity · fastpair</string>
+    <string name="scan">scan</string>
+    <string name="attack">attack</string>
+    <string name="stop">stop</string>
+    <string name="no_victim">perfil: aguardando vítima</string>
+    <string name="profile">vítima: %1$s · perfil %2$s</string>
+</resources>
