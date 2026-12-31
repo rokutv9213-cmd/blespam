@@ -1,0 +1,10 @@
+<resources>
+    <color name="bg">#FF05080A</color>
+    <color name="logbg">#FF03070A</color>
+    <color name="panel">#FF060F0C</color>
+    <color name="stroke">#FF0E2B21</color>
+    <color name="stroke_hot">#FF00FF9C</color>
+    <color name="accent">#FF00FF9C</color>
+    <color name="fg">#FFB9FFE0</color>
+    <color name="dim">#FF4F9C7A</color>
+</resources>
