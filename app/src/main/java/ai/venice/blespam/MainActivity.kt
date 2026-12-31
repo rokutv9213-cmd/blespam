@@ -105,7 +105,7 @@ class MainActivity : AppCompatActivity() {
         val prefix = when (tag) { "g" -> "$ "; "r" -> "! "; "a" -> "* "; else -> "  " }
         logView.append("$prefix$msg\n")
         if (logView.lineCount > 200) {
-            logView.text = logView.text.substringAfter('\n', "")
+            logView.text = logView.text.toString().substringAfter('\n', "")
         }
     }
 
